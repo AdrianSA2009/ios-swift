@@ -1,0 +1,17 @@
+.DS_Store
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xcresult
+*.ipa
+*.dSYM
+*.dSYM.zip
+.swiftpm/
+.build/
+
+# Kunci dan profil penandatanganan tidak boleh di-commit
+*.p12
+*.p8
+*.cer
+*.mobileprovision
